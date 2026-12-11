@@ -49,3 +49,23 @@ _autosave-*
 # macOS Finder metadata
 .DS_Store
 
+
+# --- KiCad / FreeCAD local, lock and backup files (added 2026-12-11) ---
+# KiCad local view settings (keep *.kicad_pro: it is the project file)
+*.kicad_prl
+# KiCad local history, backups, caches, autosaves, locks
+.history
+fp-info-cache
+*.lck
+\#auto_saved_files\#
+rescue-backup/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-bak
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+# LibreOffice / office lock files
+.~lock.*#
+~$*
